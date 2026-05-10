@@ -12,7 +12,7 @@ from setuptools import setup, find_packages
 
 
 tests_require = [
-    "pytest==2.3.5",
+    "pytest==9.0.3",
     "pytest-django-lite==0.1.0",
 ]
 
